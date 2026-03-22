@@ -1,0 +1,23 @@
+{
+  "skill_name": "anki-manager",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "Estou estudando os princípios SOLID em OOP. Aqui meu resumo: SRP diz que uma classe deve ter apenas uma responsabilidade. OCP diz que classes devem ser abertas para extensão mas fechadas para modificação. LSP diz que objetos de uma subclasse devem poder substituir objetos da superclasse sem quebrar o programa. ISP diz que interfaces devem ser específicas e não forçar implementações desnecessárias. DIP diz que devemos depender de abstrações, não de implementações concretas. Cria os cards no meu Anki.",
+      "expected_output": "Creates a deck like 'OOP::SOLID' or 'Programação Orientada a Objetos::SOLID', generates 5+ cards (one per principle minimum), cards in Portuguese, with auto-generated tags, uses anki card add or batch import",
+      "files": []
+    },
+    {
+      "id": 1,
+      "prompt": "Quero ver quais decks eu tenho no Anki e quantas cartas estão pendentes de revisão hoje.",
+      "expected_output": "Runs 'anki deck list' and 'anki stats due' or 'anki stats overview', presents results clearly to the user",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Resumo de Docker: Container é uma unidade isolada que empacota aplicação e suas dependências. Diferente de VM, containers compartilham o kernel do host. Dockerfile é o arquivo de instruções para construir uma imagem. Os comandos principais são FROM (imagem base), RUN (executa comando durante build), COPY (copia arquivos), CMD (comando padrão ao rodar). Docker Compose serve pra orquestrar múltiplos containers com um arquivo YAML. Volume é usado pra persistir dados fora do container. Cria as cartas pra mim.",
+      "expected_output": "Creates a deck like 'DevOps::Docker' or similar hierarchy, generates 6+ cards covering containers, Dockerfile commands, Docker Compose, volumes, cards in Portuguese with relevant tags",
+      "files": []
+    }
+  ]
+}

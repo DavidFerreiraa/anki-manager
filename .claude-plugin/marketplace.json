@@ -1,0 +1,21 @@
+{
+  "name": "anki-manager",
+  "owner": {
+    "name": "davidferreiraa"
+  },
+  "metadata": {
+    "description": "Anki flashcard management skill for Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "anki-manager",
+      "description": "Manages Anki flashcard decks and creates study cards using the anki-cli tool",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/anki-manager"
+      ]
+    }
+  ]
+}
